@@ -14,6 +14,40 @@ Sistema CRUD completo para catalogar e classificar jogos por gênero, com autent
 
 Desenvolvido como projeto prático da disciplina de **Análise e Desenvolvimento de Sistemas** no **IFRS – Instituto Federal do Rio Grande do Sul**.
 
+##
+<details>
+<summary><h2>📸 Imagens do Projeto</h2></summary>
+
+- Tela Login:
+<img width="1328" height="716" alt="image" src="https://github.com/user-attachments/assets/3a415047-d8e7-4f13-855d-d0ba0ee0311b" />
+
+- Tela Registro Novo Usuário:
+<img width="1315" height="711" alt="image" src="https://github.com/user-attachments/assets/3c77ebb4-2b0b-4334-ad18-3d8a50d452aa" />
+
+- Tela de Início: <br>
+
+Admin:
+<img width="1346" height="712" alt="image" src="https://github.com/user-attachments/assets/6e922c47-faf6-42db-879e-c33de731ce10" />
+
+Normal:
+<img width="1324" height="704" alt="image" src="https://github.com/user-attachments/assets/9dd025f6-732a-4a20-99f5-256fd9ae3c63" />
+
+- Tela Jogos: <br>
+
+Admin:
+<img width="1355" height="728" alt="image" src="https://github.com/user-attachments/assets/0949bfb9-64cc-4694-aa5e-67c13086adb3" />
+
+Normal:
+<img width="1360" height="730" alt="image" src="https://github.com/user-attachments/assets/2e039aee-ed79-44d6-8a57-532ad66e70cb" />
+
+- Tela Gêneros: (Somente Admin)
+<img width="1350" height="730" alt="image" src="https://github.com/user-attachments/assets/788b2a37-1208-46c1-9272-608bc7e0178a" />
+
+- Tela Usuários: (Somente Admin)
+<img width="1353" height="735" alt="image" src="https://github.com/user-attachments/assets/191f5b38-3ebd-492c-aca6-905916e26fd4" />
+
+</details>
+
 ## ✨ Funcionalidades
 
 - 🔐 **Autenticação** — login com validação de credenciais e controle de sessão
