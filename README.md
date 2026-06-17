@@ -14,7 +14,6 @@ Sistema CRUD completo para catalogar e classificar jogos por gênero, com autent
 
 Desenvolvido como projeto prático da disciplina de **Análise e Desenvolvimento de Sistemas** no **IFRS – Instituto Federal do Rio Grande do Sul**.
 
-##
 <details>
 <summary><h2>📸 Imagens do Projeto</h2></summary>
 
@@ -71,7 +70,7 @@ Normal:
 ```
 src/main/java/org/example/
 ├── db/
-│   └── Conexao.java          # Configuração da conexão JDBC
+│   └── Conexao.java
 ├── model/
 │   ├── Usuario.java
 │   ├── Jogos.java
@@ -83,7 +82,7 @@ src/main/java/org/example/
 └── view/
     ├── TelaLogin.java
     ├── TelaInicial.java
-    ├── TelaUsuarios.java     # Restrita a admins
+    ├── TelaUsuarios.java
     ├── TelaJogos.java
     └── TelaGenero.java
 ```
