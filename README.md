@@ -14,8 +14,10 @@ Sistema CRUD completo para catalogar e classificar jogos por gênero, com autent
 
 Desenvolvido como projeto prático da disciplina de **Análise e Desenvolvimento de Sistemas** no **IFRS – Instituto Federal do Rio Grande do Sul**.
 
+## 📸 Imagens do Projeto
+
 <details>
-<summary><h2>📸 Imagens do Projeto</h2></summary>
+<summary>Clique para visualizar as imagens</summary>
 
 - Tela Login:
 <img width="1328" height="716" alt="image" src="https://github.com/user-attachments/assets/3a415047-d8e7-4f13-855d-d0ba0ee0311b" />
